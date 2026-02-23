@@ -1,0 +1,115 @@
+.container1 {
+    background-color: #f4f4f4;
+    min-height: 400px;
+}
+
+.container2 {
+    background-color: #c7d0db;
+    min-height: 400px;
+}
+
+.profile-img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+    display: block;
+    margin: auto;
+}
+
+.section-title {
+    font-weight: bold;
+    color: black;
+    letter-spacing: 1px;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 300;
+    text-transform: uppercase;
+}
+
+.container1 {
+    color: black;
+}
+
+.container1 i {
+    color: #8c9aa8;
+    margin-right: 8px;
+}
+
+.language-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.language-row span {
+    width: 80px;
+    /* ভাষার নামের জন্য জায়গা */
+}
+
+.language-bar {
+    height: 10px;
+    border-radius: 6px;
+    background-color: #cfd8e3;
+}
+
+.skill {
+    margin-left: 50px;
+}
+
+.interests {
+    display: flex;
+    flex-wrap: wrap;
+    /* এটা খুব important */
+    gap: 25px;
+    width: 150px;
+    font-size: 25px;
+    /* width কমালে নিচে চলে যাবে */
+}
+
+.container2 {
+    background-color: #c7d0db;
+    min-height: 100%;
+    padding-top: 40px;
+}
+
+.main-name {
+    font-size: 40px;
+    font-family: 'Oswald', sans-serif;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.sub-title {
+    letter-spacing: 3px;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.right-heading {
+    background-color: #e6e6e6;
+    padding: 8px 15px;
+    font-family: 'Oswald', sans-serif;
+    letter-spacing: 2px;
+}
+
+.right-block {
+    margin-top: 15px;
+}
+
+.right-block h5 {
+    font-weight: bold;
+}
+
+.institution {
+    font-size: 14px;
+    color: #555;
+}
+
+.right-block ul {
+    padding-left: 18px;
+}
+
+.right-block li {
+    margin-bottom: 5px;
+}
